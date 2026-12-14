@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramadhan Berarti Berbagi 1448 H - Rumah Qur'an Jayakarta</title>
+<!-- PWA - BIAR JADI APLIKASI -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#061A2E">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Berarti Berbagi">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  body{font-family:'Plus Jakarta Sans',sans-serif; background:#061A2E;}
+  .islamic-bg{background:linear-gradient(180deg,#061A2E 0%,#0A2E5A 20%,#0F4D8A 35%,#0F4D2E 60%,#1A7A4A 82%,#7ED491 100%);}
+  .gold{color:#F6D365;} .gold-bright{color:#FFE88A;}
+  .card-light{background:#FFFFFF; border:2px solid #F6D365;}
+  .gold-btn{background:linear-gradient(135deg,#F6D365,#C9A227); color:#111 !important;}
+  .campaign-active{border-color:#0F4D2E !important; background:#F0FFF4 !important;}
+</style>
+</head>
+<body class="flex justify-center py-3 px-3">
+<div class="w-full max-w-[430px] islamic-bg rounded-[2rem] overflow-hidden shadow-2xl pb-24 relative">
+
+  <!-- HEADER -->
+  <div class="flex items-center justify-between px-5 pt-5">
+    <div class="flex items-center gap-2.5">
+      <div class="w-12 h-12 gold-btn rounded-full flex items-center justify-center text-2xl">🌙</div>
+      <div class="leading-tight"><p class="font-black text-[15px] gold">RUMAH QUR'AN JAYAKARTA</p><p class="text-white text-[11px]">Yayasan Rumah Qur'an Jayakarta</p></div>
+    </div><span class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">🔔</span>
+  </div>
+
+  <!-- HERO 1448 H -->
+  <div class="text-center px-5 mt-4">
+    <span class="bg-[#F6D365] text-black text-[11px] font-black px-4 py-1.5 rounded-full">RAMADHAN 1448 H</span>
+    <h1 class="text-white font-black text-[34px] leading-[1.05] mt-3">Berarti<br><span class="gold-bright">Berbagi</span></h1>
+    <p class="text-white font-bold text-[16px] mt-1">" Satu Aksi, Beribu Arti "</p>
+    <p class="text-white/85 text-[13px] mt-1">Meneguhkan Semangat Cinta Ber-Qur'an<br>di 98 Rumah Qur'an Binaan DKI Jakarta</p>
+    <div class="bg-[#061A2E]/70 border border-[#F6D365]/60 rounded-2xl p-3 mt-4">
+      <p class="text-[#FFE88A] font-bold text-[11px] tracking-widest">MENUJU RAMADHAN 1448 H</p>
+      <p id="countdownRamadhan" class="text-white font-black text-[20px] mt-1">00 Hari : 00 Jam : 00 Menit</p>
+      <p class="text-white/70 text-[11px]">Perkiraan 1 Ramadhan 1448 H • 7 Februari 2027</p>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="grid grid-cols-3 gap-2 px-4 mt-4">
+    <div class="bg-white rounded-2xl py-3 text-center border-2 border-[#F6D365]"><p class="text-xl font-black text-black">98</p><p class="text-[11px] font-bold text-[#0F4D2E]">Rumah Qur'an</p></div>
+    <div class="bg-white rounded-2xl py-3 text-center border-2 border-[#F6D365]"><p class="text-xl font-black text-black">2.450</p><p class="text-[11px] font-bold text-[#0F4D2E]">Santri Binaan</p></div>
+    <div class="bg-white rounded-2xl py-3 text-center border-2 border-[#F6D365]"><p class="text-xl font-black text-black">5</p><p class="text-[11px] font-bold text-[#0F4D2E]">Wilayah DKI</p></div>
+  </div>
+
+  <!-- TARGET -->
+  <div class="mx-4 mt-4 bg-[#061A2E]/80 border-2 border-[#F6D365] rounded-[1.5rem] p-4 text-center">
+    <p class="text-[#FFE88A] font-bold text-[11px] tracking-widest">TARGET RAMADHAN 1448 H</p>
+    <p class="text-white font-black text-[28px] mt-1">Rp 179.250.000,-</p>
+    <p class="text-white/80 text-xs">Seratus Tujuh Puluh Sembilan Juta Dua Ratus Lima Puluh Ribu Rupiah</p>
+    <div class="bg-white/20 rounded-full h-3 mt-3 overflow-hidden"><div class="gold-btn h-full rounded-full" style="width:42%"></div></div>
+    <p class="text-white/85 text-xs mt-2">Terkumpul <span class="text-[#FFE88A] font-bold">Rp 75.250.000 (42%)</span> • 1.128 Donatur</p>
+    <a href="#donasi" class="block gold-btn py-3 rounded-full font-black mt-3 text-sm">🌙 Donasi Sekarang →</a>
+  </div>
+
+  <!-- KENAPA BERBAGI -->
+  <div class="mx-4 mt-5 bg-white rounded-2xl p-4">
+    <h2 class="font-black text-black text-[16px]">Kenapa Harus Berbagi?</h2>
+    <p class="text-[13px] text-[#444] leading-relaxed mt-2">Berdasarkan penelitian Institut Ilmu Al-Qur'an (IIQ), <b class="text-black">72,25% umat Islam Indonesia masih buta huruf Al-Qur'an.</b> Jangankan memahami, untuk membacanya saja belum bisa.</p>
+    <p class="text-[13px] text-[#444] leading-relaxed mt-2">Di Ramadhan 1448 H ini, Yayasan Rumah Qur'an Jayakarta hadir lewat <b class="text-black">Program Berarti Berbagi</b> untuk 98 Rumah Qur'an & 2.450 santri binaan di DKI Jakarta.</p>
+  </div>
+
+  <!-- 3 PROGRAM -->
+  <div class="px-4 mt-5">
+    <h2 class="font-black text-[19px] text-white">Pilih <span class="gold-bright">Program 1448 H</span></h2>
+    <p class="text-white/85 text-[13px]">Tap program untuk donasi sesuai paket.</p>
+    <div class="flex flex-col gap-2.5 mt-3" id="listProgram"></div>
+  </div>
+
+  <!-- FORM DONASI -->
+  <div id="donasi" class="mx-4 mt-5 bg-white rounded-[1.5rem] p-4">
+    <h2 class="font-black text-[18px] text-black text-center">Form Donasi 1448 H</h2>
+    <p class="text-center text-xs text-[#666]">Program: <span id="programTerpilih" class="font-bold text-[#0F4D2E]">Buka Puasa & Sahur Bergizi</span></p>
+    <p class="font-bold text-black text-sm mt-4">Jenis Donasi</p>
+    <div class="grid grid-cols-2 gap-2 mt-2">
+      <button onclick="pilihJenis(this,'Zakat Penghasilan')" class="jenis-btn bg-[#0F4D2E] text-white py-2.5 rounded-full font-bold text-xs">Zakat Penghasilan</button>
+      <button onclick="pilihJenis(this,'Zakat Maal')" class="jenis-btn bg-[#FFF8C0] border border-[#E9D48A] py-2.5 rounded-full font-bold text-black text-xs">Zakat Maal</button>
+      <button onclick="pilihJenis(this,'Infaq / Sedekah')" class="jenis-btn bg-[#FFF8C0] border border-[#E9D48A] py-2.5 rounded-full font-bold text-black text-xs">Infaq / Sedekah</button>
+      <button onclick="pilihJenis(this,'Wakaf')" class="jenis-btn bg-[#FFF8C0] border border-[#E9D48A] py-2.5 rounded-full font-bold text-black text-xs">Wakaf</button>
+    </div>
+    <p class="font-bold text-black text-sm mt-4">Pilih Paket</p>
+    <div class="grid grid-cols-3 gap-2 mt-2">
+      <button onclick="pilihNominal(this,50000)" class="nominal-btn bg-[#FFF8C0] border border-[#E9D48A] py-2.5 rounded-full font-bold text-black text-xs">Rp 50rb<br><span class="font-normal text-[10px]">1 Paket Buka</span></button>
+      <button onclick="pilihNominal(this,150000)" class="nominal-btn bg-[#0F4D2E] text-[#FFE88A] py-2.5 rounded-full font-bold text-xs">Rp 150rb<br><span class="font-normal text-[10px]">1 Bingkisan Santri</span></button>
+      <button onclick="pilihNominal(this,250000)" class="nominal-btn bg-[#FFF8C0] border border-[#E9D48A] py-2.5 rounded-full font-bold text-black text-xs">Rp 250rb<br><span class="font-normal text-[10px]">1 Bingkisan Guru</span></button>
+    </div>
+    <input id="nominalCustom" type="number" placeholder="Nominal lain: 100000" class="w-full bg-[#FFF8C0] border border-[#E9D48A] rounded-full px-4 py-3 text-black text-sm outline-none mt-2" oninput="updateNominal(this.value)">
+    <p class="font-bold text-black text-sm mt-4">Data Donatur</p>
+    <input id="namaDonatur" placeholder="Nama Lengkap" class="w-full bg-[#FFF8C0] border border-[#E9D48A] rounded-full px-4 py-3 text-black text-sm outline-none mt-1">
+    <input id="waDonatur" placeholder="No. WA: 08xx..." class="w-full bg-[#FFF8C0] border border-[#E9D48A] rounded-full px-4 py-3 text-black text-sm outline-none mt-2">
+    <input id="emailDonatur" placeholder="Email (opsional)" class="w-full bg-[#FFF8C0] border border-[#E9D48A] rounded-full px-4 py-3 text-black text-sm outline-none mt-2">
+    <label class="flex items-start gap-2 mt-3 text-xs text-[#444]"><input type="checkbox" id="doaCheck" checked class="w-4 h-4 mt-0.5"> Saya ingin layanan do'a dari para santri tahfidz (online/offline)</label>
+    <label class="flex items-start gap-2 mt-2 text-xs text-[#444]"><input type="checkbox" checked class="w-4 h-4 mt-0.5"> Saya bersedia menerima update laporan penyaluran via WA/Email</label>
+    <div class="bg-[#FFF8C0] border-2 border-[#C9A227] rounded-xl p-4 mt-4 text-center">
+      <p class="text-xs font-bold text-[#0F4D2E]">TRANSFER KE - BSI</p>
+      <p class="font-black text-black text-[22px] tracking-wide">7772224006</p>
+      <p class="text-xs text-[#444]">a.n Yys. Rumah Qur'an Jayakarta</p>
+      <div class="flex gap-2 mt-3"><button onclick="salinRekening()" class="flex-1 bg-[#0F4D2E] text-white py-2.5 rounded-full font-bold text-xs">📋 Salin Rekening</button><button onclick="bukaQRIS()" class="flex-1 gold-btn py-2.5 rounded-full font-bold text-xs">📷 Scan QRIS</button></div>
+      <p class="text-[11px] text-[#666] mt-2">QRIS untuk semua bank, OVO, Gopay, dll</p>
+    </div>
+    <button onclick="konfirmasiDonasi()" class="w-full gold-btn py-3.5 rounded-full font-black text-[15px] mt-4">💛 Konfirmasi Donasi <span id="nominalTombol">Rp 150.000</span> →</button>
+    <p class="text-center text-[11px] text-[#888] mt-2">Setelah transfer, konfirmasi via WA Admin agar dicatat & didoakan santri</p>
+  </div>
+
+  <!-- TUJUAN & DAMPAK -->
+  <div class="mx-4 mt-5 bg-white rounded-2xl p-4">
+    <h2 class="font-black text-black">Tujuan Program</h2>
+    <ul class="text-[13px] text-[#444] leading-relaxed mt-2 list-disc pl-4 space-y-1.5">
+      <li>Meningkatkan semangat Guru Mengaji & Dai Pendamping Rumah Qur'an</li>
+      <li>Menambah semangat & bahagia santri dengan aktivitas Ramadhan</li>
+      <li>Meningkatkan kesejahteraan Guru Mengaji menyambut Idul Fitri</li>
+    </ul>
+    <h2 class="font-black text-black mt-4">Dampak Program</h2>
+    <ul class="text-[13px] text-[#444] leading-relaxed mt-2 list-disc pl-4 space-y-1.5">
+      <li>Bertambahnya jumlah santri & masyarakat yang ingin belajar Al-Qur'an</li>
+      <li>Bertambahnya jumlah yang bisa membaca Al-Qur'an</li>
+      <li>Berjalannya pengajian masyarakat di lingkungan RQ secara berkelanjutan</li>
+    </ul>
+  </div>
+
+  <!-- BENEFIT DONOR -->
+  <div class="px-4 mt-5">
+    <h2 class="font-black text-[19px] text-white">Benefit Bagi <span class="gold-bright">Donor</span></h2>
+    <div class="grid grid-cols-2 gap-2 mt-3">
+      <div class="bg-white rounded-2xl p-3"><span class="text-2xl">🏢</span><p class="font-bold text-black text-[12px] mt-1 leading-tight">Logo Lembaga di Media Publikasi</p></div>
+      <div class="bg-white rounded-2xl p-3"><span class="text-2xl">📰</span><p class="font-bold text-black text-[12px] mt-1 leading-tight">Publikasi di hidayatullah.com & rqjayakarta.id</p></div>
+      <div class="bg-white rounded-2xl p-3"><span class="text-2xl">📖</span><p class="font-bold text-black text-[12px] mt-1 leading-tight">Majalah Suara Hidayatullah FREE 6 Bulan</p></div>
+      <div class="bg-white rounded-2xl p-3"><span class="text-2xl">🤲</span><p class="font-bold text-black text-[12px] mt-1 leading-tight">Layanan Doa Santri Tahfidz Online / Offline</p></div>
+      <div class="bg-white rounded-2xl p-3 col-span-2"><span class="text-2xl">📍</span><p class="font-bold text-black text-[12px] mt-1">Dapat Berkunjung ke Lokasi Program Rumah Qur'an</p></div>
+    </div>
+  </div>
+
+  <!-- KONTAK - WA SUDAH 0821-1319-1875 -->
+  <div class="mx-4 mt-5 bg-[#061A2E] rounded-[1.5rem] p-5 text-center border-2 border-[#F6D365]">
+    <p class="font-black text-white text-[16px]">Informasi & Konfirmasi</p>
+    <p class="text-white/85 text-[13px] mt-1 leading-relaxed">Jl. Poltangan III No. 3A, RT.2/RW.10<br>Pejaten Timur, Pasar Minggu<br>Jakarta Selatan, DKI Jakarta 12510</p>
+    <p class="text-[#FFE88A] font-bold text-sm mt-2">📞 0821-1319-1875</p>
+    <p class="text-white/80 text-xs">Admin • rqjayakarta.adm@gmail.com<br>www.rqjayakarta.id</p>
+    <a href="https://wa.me/6282113191875?text=Assalamu'alaikum%2C%20saya%20mau%20konfirmasi%20donasi%20Ramadhan%201448%20H%20Berarti%20Berbagi" class="block gold-btn py-3 rounded-full font-bold mt-3 text-sm">💬 Chat Admin RQJ →</a>
+  </div>
+
+  <p class="text-center text-[11px] text-white/85 mt-5 font-medium">Ramadhan 1448 H • Berarti Berbagi<br>"Satu Aksi, Beribu Arti"<br>© Yayasan Rumah Qur'an Jayakarta</p>
+
+  <div class="mx-4 mt-4 bg-white rounded-full shadow-2xl border-2 border-[#F6D365] flex justify-between px-6 py-3 sticky bottom-3">
+    <a href="#" class="flex flex-col items-center"><span class="text-xl">🏠</span><span class="text-[10px] font-bold text-black">Beranda</span></a>
+    <a href="#donasi" class="flex flex-col items-center"><span class="text-xl">🎯</span><span class="text-[10px] font-semibold text-[#666]">Program</span></a>
+    <a href="#donasi" class="flex flex-col items-center"><span class="text-xl">💛</span><span class="text-[10px] font-semibold text-[#666]">Donasi</span></a>
+    <a href="#" class="flex flex-col items-center"><span class="text-xl">📜</span><span class="text-[10px] font-semibold text-[#666]">Laporan</span></a>
+    <a href="#" class="flex flex-col items-center"><span class="text-xl">👤</span><span class="text-[10px] font-semibold text-[#666]">Profil</span></a>
+  </div>
+</div>
+
+<script>
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }
+  const programs=[
+    {nama:'Buka Puasa & Sahur Bergizi', desc:'Buka Puasa & Sahur Bergizi untuk Penghafal Al-Qur\'an agar lebih sehat menjalani ibadah di Ramadhan 1448 H.', harga:50000, target:2450, total:122500000, persen:45, emoji:'🍽️', img:'https://images.unsplash.com/photo-1542810634-71277d95dcbb?w=400&q=80'},
+    {nama:'Bingkisan Santri Dhuafa Penghafal Al-Qur\'an', desc:'Bingkisan untuk Penghafal Al-Qur\'an di RQ Boarding agar bertambah bahagia sambut Idul Fitri 1448 H.', harga:150000, target:215, total:32250000, persen:38, emoji:'🎁', img:'https://images.unsplash.com/photo-1593113598332-cd288d649433?w=400&q=80'},
+    {nama:'Bingkisan Guru Mengaji Rumah Qur\'an', desc:'Bingkisan untuk Guru Mengaji RQ Binaan agar bertambah bahagia sambut Idul Fitri 1448 H.', harga:250000, target:98, total:24500000, persen:52, emoji:'👨‍🏫', img:'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=80'},
+  ];
+  let programAktif=1, jenisAktif='Zakat Penghasilan', nominalAktif=150000;
+  function formatRp(n){ return 'Rp '+n.toLocaleString('id-ID'); }
+  function renderProgram(){
+    document.getElementById('listProgram').innerHTML=programs.map((p,i)=>`
+      <button onclick="pilihProgram(${i})" class="bg-white rounded-2xl p-3 flex gap-3 text-left w-full border-2 ${i===programAktif?'campaign-active':'border-[#F6D365]'}">
+        <img src="${p.img}" class="w-16 h-16 object-cover rounded-xl shrink-0">
+        <div class="flex-1"><p class="font-black text-black text-[13px] leading-tight">${p.emoji} ${p.nama}</p><p class="text-[11px] text-[#666] mt-0.5">${p.desc}</p><p class="text-[12px] font-bold text-[#0F4D2E] mt-1">${formatRp(p.harga)} /paket • ${p.target} penerima • Target ${formatRp(p.total)}</p><div class="bg-[#EDEDED] rounded-full h-2 mt-1.5 overflow-hidden"><div class="bg-[#0F4D2E] h-full rounded-full" style="width:${p.persen}%"></div></div></div>
+        <span class="bg-[#C9A227] text-black text-[11px] font-bold px-2 py-1 rounded-full shrink-0 h-fit">${p.persen}%</span>
+      </button>`).join('');
+    document.getElementById('programTerpilih').textContent=programs[programAktif].nama;
+  }
+  renderProgram();
+  function pilihProgram(i){ programAktif=i; nominalAktif=programs[i].harga; document.getElementById('nominalTombol').textContent=formatRp(nominalAktif); renderProgram(); }
+  function pilihJenis(btn,jenis){ jenisAktif=jenis; document.querySelectorAll('.jenis-btn').forEach(b=>{b.className='jenis-btn bg-[#FFF8C0] border border-[#E9D48A] py-2.5 rounded-full font-bold text-black text-xs'}); btn.className='jenis-btn bg-[#0F4D2E] text-white py-2.5 rounded-full font-bold text-xs'; }
+  function pilihNominal(btn,nominal){ nominalAktif=nominal; document.getElementById('nominalCustom').value=''; document.querySelectorAll('.nominal-btn').forEach(b=>{b.className='nominal-btn bg-[#FFF8C0] border border-[#E9D48A] py-2.5 rounded-full font-bold text-black text-xs'}); btn.className='nominal-btn bg-[#0F4D2E] text-[#FFE88A] py-2.5 rounded-full font-bold text-xs'; document.getElementById('nominalTombol').textContent=formatRp(nominal); }
+  function updateNominal(val){ if(val){ nominalAktif=parseInt(val); document.getElementById('nominalTombol').textContent=formatRp(nominalAktif); } }
+  function salinRekening(){ navigator.clipboard.writeText('7772224006'); alert('Rekening BSI 7772224006 a.n Yys. Rumah Qur\'an Jayakarta berhasil disalin!'); }
+  function bukaQRIS(){ alert('Silakan scan QRIS di proposal / hubungi Admin RQJ 0821-1319-1875 untuk QRIS.'); }
+  function konfirmasiDonasi(){
+    const nama=document.getElementById('namaDonatur').value || 'Hamba Allah';
+    const wa=document.getElementById('waDonatur').value || '-';
+    const email=document.getElementById('emailDonatur').value || '-';
+    const doa=document.getElementById('doaCheck').checked ? 'Ya, saya ingin layanan doa santri tahfidz' : 'Tidak';
+    const program=programs[programAktif].nama;
+    const teks=encodeURIComponent(`Assalamu'alaikum Admin RQJ, saya mau konfirmasi donasi Ramadhan 1448 H Berarti Berbagi:\n\nNama: ${nama}\nWA: ${wa}\nEmail: ${email}\nJenis: ${jenisAktif}\nProgram: ${program}\nNominal: ${formatRp(nominalAktif)}\nLayanan Doa Santri: ${doa}\n\nMohon konfirmasi ya, jazakumullah khair.`);
+    window.open(`https://wa.me/6282113191875?text=${teks}`,'_blank');
+  }
+  function updateCountdown(){
+    const target=new Date('2027-02-07T00:00:00+07:00'); const now=new Date(); const diff=target-now;
+    if(diff<=0){ document.getElementById('countdownRamadhan').textContent='Ramadhan Telah Tiba! Marhaban Ya Ramadhan'; return; }
+    const hari=Math.floor(diff/86400000); const jam=Math.floor(diff%86400000/3600000); const menit=Math.floor(diff%3600000/60000);
+    document.getElementById('countdownRamadhan').textContent=`${hari} Hari : ${jam} Jam : ${menit} Menit`;
+  }
+  setInterval(updateCountdown,60000); updateCountdown();
+</script>
+</body>
+</html>
